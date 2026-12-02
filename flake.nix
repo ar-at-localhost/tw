@@ -75,6 +75,9 @@
       {pkgs, ...}: mkOutputs pkgs
     );
 
-    nixvimModules.tw = ./nixvim.nix;
+    nixvimModules = {
+      default = ./nixvim.nix;
+      tw = ./nixvim.nix;
+    };
   };
 }
